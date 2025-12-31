@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+
+}
+html, body { height:100%; margin:0; }
+body {
+  display: flex;
+  flex-direction: column; /* optional */
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  min-height: 100vh;
+  gap: 0.5rem;             /* small space between elements */
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+}       
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #10416e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-align: center;
+    justify-content: center;    
+}
+button:hover {
+    background-color: #2a84bd;
+}
+.box {
+    border: 2px solid #333;
+   height: 150px;
+    width: 200px;
+    padding: 20px;
+    display: inline-block;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#output {
+    margin-top: 20px;
+    font-size: 60px;
+    color: #555;
+
+}
+.output {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #555;
+}
+h1, button, .output { margin: 0; } /* remove default gaps */
